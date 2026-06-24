@@ -1,0 +1,17 @@
+2026-06-23 21:41:57,971 INFO utils.logger - Iniciando prueba GET post por ID
+2026-06-23 21:41:57,971 INFO utils.logger - Obteniendo post con ID 1
+2026-06-23 21:41:58,317 INFO utils.logger - Prueba GET post por ID finalizada correctamente
+2026-06-23 21:41:58,323 INFO utils.logger - Iniciando prueba GET todos los posts
+2026-06-23 21:41:58,323 INFO utils.logger - Obteniendo todos los posts
+2026-06-23 21:41:58,583 INFO utils.logger - Prueba GET todos los posts finalizada correctamente
+2026-06-23 21:41:58,586 INFO utils.logger - Iniciando prueba POST
+2026-06-23 21:41:58,586 INFO utils.logger - Creando nuevo post
+2026-06-23 21:41:59,409 INFO utils.logger - Prueba POST finalizada correctamente
+2026-06-23 21:41:59,413 INFO utils.logger - Iniciando prueba GET usuario por ID
+2026-06-23 21:41:59,413 INFO utils.logger - Obteniendo usuario con ID 1
+2026-06-23 21:41:59,723 INFO utils.logger - Prueba GET usuario por ID finalizada correctamente
+2026-06-23 21:41:59,728 INFO utils.logger - Iniciando prueba GET todos los usuarios
+2026-06-23 21:41:59,728 INFO utils.logger - Obteniendo todos los usuarios
+2026-06-23 21:42:00,202 INFO utils.logger - Prueba GET todos los usuarios finalizada correctamente
+2026-06-23 21:42:00,207 INFO utils.logger - Iniciando prueba POST usuario
+2026-06-23 21:42:00,208 INFO utils.logger - Creando nuevo usuario
